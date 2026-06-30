@@ -713,8 +713,6 @@ ul { list-style: none; }
   color: var(--gold);
   flex-shrink: 0;
 }
-.servico-card-destaque h3 { color: var(--white); }
-.servico-card-destaque p  { color: rgba(255,255,255,0.55); }
 
 .servico-icon {
   width: 52px; height: 52px;
@@ -744,6 +742,8 @@ ul { list-style: none; }
   color: var(--dark);
   line-height: 1.72;
 }
+.servico-card.servico-card-destaque h3 { color: var(--white); }
+.servico-card.servico-card-destaque p  { color: rgba(255,255,255,0.55); }
 .servicos-cta {
   background: var(--dark);
   border-radius: var(--radius-lg);
@@ -852,7 +852,7 @@ ul { list-style: none; }
 .diferenciais {
   background:
     linear-gradient(150deg, rgba(10,10,10,0.96) 0%, rgba(15,10,2,0.95) 50%, rgba(10,10,10,0.97) 100%),
-    url('https://images.unsplash.com/photo-1560472354-b33ff0c44a43?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat fixed;
+    url('images/bg-diferenciais.jpg') center/cover no-repeat fixed;
 }
 @supports (-webkit-touch-callout: none) {
   .diferenciais { background-attachment: scroll; }
